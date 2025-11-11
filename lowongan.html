@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jobs - JobInsch</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html">
+                <img src="assets/icon/JobInsch.png" alt="Logo Job" />
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="lowongan.html">Job</a>
+                <a href="#" class="btn btn-outline">Sign In</a>
+                <a href="#" class="btn btn-primary" style="color: white">Sign Up</a>
+            </div>
+            <button class="hamburger" id="hamburger"><img src="assets/icon/menu.png" alt="menu icon" /></button>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <aside>
+            <div class="search-bar">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search jobs..." />
+                <button class="filterIcon" id="filtenIcon"><img src="assets/icon/filter.png" alt="menu icon" /></button>
+            </div>
+
+            <div class="filters">
+                <div class="filter-section">
+                    <h3 class="filter-title">Level</h3>
+                    <div class="filter-options" id="levelFilter">
+                        <!-- Filter Level -->
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title">Contract Type</h3>
+                    <div class="filter-options" id="contractTypeFilter">
+                        <!-- Filter Contract Type -->
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title">Position</h3>
+                    <div class="filter-options" id="positionFilter">
+                        <!-- Filter Position -->
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title">City</h3>
+                    <div class="filter-options" id="cityFilter">
+                        <!-- Filter City -->
+                    </div>
+                </div>
+            </div>
+        </aside>
+        <div>
+            <article>
+                <div class="job-listings" id="jobListings">
+                    <!-- List Job -->
+                </div>
+                <button class="load-more" id="loadMoreBtn">Load More</button>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="index.html"><img src="assets/icon/JobInsch.png" alt="Logo Job" /></a>
+            <p>© 2024 | PT Insch Solusi Indo</p>
+        </div>
+    </footer>
+
+    <script>
+        let jobs = [];
+        let displayedJobs = 4;
+        let filters = {
+            search: '',
+            level: new Set(),
+            contractType: new Set(),
+            position: new Set(),
+            city: new Set(),
+        };
+
+        async function fetchJobs() {
+            try {
+                const response = await fetch('assets/data.json');
+                jobs = await response.json();
+                initializeFilters();
+                renderJobs();
+            } catch (error) {
+                console.error('Error loading jobs:', error);
+            }
+        }
+
+        function initializeFilters() {
+            const uniqueValues = {
+                level: new Set(jobs.map((job) => job.job.level)),
+                contractType: new Set(jobs.map((job) => job.job.contractType)),
+                position: new Set(jobs.map((job) => job.job.position)),
+                city: new Set(jobs.map((job) => job.job.location.city)),
+            };
+
+            Object.entries(uniqueValues).forEach(([key, values]) => {
+                const container = document.getElementById(`${key}Filter`);
+                container.innerHTML = Array.from(values)
+                    .map(
+                        (value) => `
+                    <label class="filter-option">
+                        <input type="checkbox" value="${value}" data-filter="${key}">
+                        ${value}
+                    </label>
+                `
+                    )
+                    .join('');
+            });
+        }
+
+        function filterJobs() {
+            return jobs.filter((job) => {
+                if (
+                    filters.search &&
+                    !job.job.title.toLowerCase().includes(filters.search.toLowerCase())
+                ) {
+                    return false;
+                }
+
+                if (filters.level.size > 0 && !filters.level.has(job.job.level))
+                    return false;
+                if (
+                    filters.contractType.size > 0 &&
+                    !filters.contractType.has(job.job.contractType)
+                )
+                    return false;
+                if (
+                    filters.position.size > 0 &&
+                    !filters.position.has(job.job.position)
+                )
+                    return false;
+                if (filters.city.size > 0 && !filters.city.has(job.job.location.city))
+                    return false;
+
+                return true;
+            });
+        }
+
+        function renderJobs() {
+            const filteredJobs = filterJobs();
+            const container = document.getElementById('jobListings');
+            const jobsToShow = filteredJobs.slice(0, displayedJobs);
+
+            container.innerHTML = jobsToShow
+                .map(
+                    (job) => `
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="job-logo">
+                            <img src="${job.company.logo}" alt="${job.company.name} logo">
+                        </div>
+                        <a target="_blank" href="detail.html?slug=${job.slug}" class="btn btn-outline">View Details</a>
+                    </div>
+                    <h3 class="job-title">${job.job.title}</h3>
+                    <p class="job-location">${job.job.location.city}</p>
+                    <p class="job-deadline">Deadline : ${job.job.deadline}</p>
+                    <p class="job-company">${job.company.name}</p>
+                </article>
+            `
+                )
+                .join('');
+
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+            loadMoreBtn.style.display =
+                filteredJobs.length > displayedJobs ? 'block' : 'none';
+        }
+
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            filters.search = e.target.value;
+            displayedJobs = 4;
+            renderJobs();
+        });
+
+        document.addEventListener('change', (e) => {
+            if (e.target.matches('input[type="checkbox"]')) {
+                const filterType = e.target.dataset.filter;
+                const value = e.target.value;
+
+                if (e.target.checked) {
+                    filters[filterType].add(value);
+                } else {
+                    filters[filterType].delete(value);
+                }
+
+                displayedJobs = 4;
+                renderJobs();
+            }
+        });
+
+        document.getElementById('loadMoreBtn').addEventListener('click', () => {
+            displayedJobs += 4;
+            renderJobs();
+        });
+
+        fetchJobs();
+    </script>
+    <script src="assets/js/menu.js"></script>
+</body>
+
+</html>

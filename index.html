@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JobInsch - Find Your Dream Job</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html">
+                <img src="assets/icon/JobInsch.png" alt="Logo Job" />
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#contact">Contact</a>
+                <a href="lowongan.html">Job</a>
+                <a href="#" class="btn btn-outline">Sign In</a>
+                <a href="#" class="btn btn-primary" style="color: white">Sign Up</a>
+            </div>
+            <button class="hamburger" id="hamburger"><img src="assets/icon/menu.png" alt="menu icon" /></button>
+        </nav>
+    </header>
+
+    <main>
+        <article class="hero container">
+            <div class="hero-content">
+                <h1>It's Easy to Find Your <span>Dream Job</span></h1>
+                <p>
+                    Explore thousands of jobs in one place and get the job of your dream
+                </p>
+                <a href="lowongan.html" class="btn btn-primary">Explore Job</a>
+            </div>
+            <div class="hero-image">
+                <img src="assets/icon/bro.png" alt="Job search illustration" />
+            </div>
+        </article>
+
+        <div class="content-popular">
+            <article class="popular-jobs">
+                <div class="container">
+                    <h2 class="section-title">Explore Popular Jobs</h2>
+                    <p class="section-desc">
+                        Get the most exciting jobs from all around the world and grow your
+                        career fast with others.
+                    </p>
+                    <div class="jobs-grid" id="popularJobs">
+                        <!-- Data popular jobs -->
+                    </div>
+                    <a href="lowongan.html" class="btn btn-primary">Show All Jobs</a>
+                </div>
+            </article>
+
+            <aside class="static-info">
+                <div class="stat-title">
+                    <img src="assets/icon/stats.png" alt="stat icon">
+                    <h3>Job Statistics</h3>
+                </div>
+                <div class="featured-jobs">
+                    <div class="job-stat">
+                        <div class="stat-info">
+                            <h4>Active Jobs</h4>
+                            <p>300</p>
+                        </div>
+                    </div>
+                    <div class="job-stat">
+                        <div class="stat-info">
+                            <h4>Companies</h4>
+                            <p>50</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-box">
+                    <h3>Ready to find your dream job?</h3>
+                    <p>Create your profile and let employers find you</p>
+                    <a href="#" class="btn">Create Profile</a>
+                </div>
+            </aside>
+        </div>
+
+        <article class="newsletter" id="contact">
+            <div class="newsletter-content container">
+                <div class="newsletter-info">
+                    <h2>Always get the latest information</h2>
+                    <form class="email-form">
+                        <input type="email" class="email-input" placeholder="Your Email" />
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+                <div class="newsletter-image">
+                    <img src="assets/icon/amico.png" alt="Newsletter Image illustration" />
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="index.html"><img src="assets/icon/JobInsch.png" alt="Logo Job" /></a>
+            <p>© 2024 | PT Insch Solusi Indo</p>
+        </div>
+    </footer>
+
+    <script>
+        async function loadPopularJobs() {
+            try {
+                const response = await fetch('assets/data.json');
+                const jobs = await response.json();
+
+                const popularJobs = jobs.filter((job) => job.isPopular).slice(0, 3);
+                const jobGrid = document.getElementById('popularJobs');
+
+                popularJobs.forEach((job) => {
+                    const jobCard = document.createElement('div');
+                    jobCard.className = 'job-card';
+                    jobCard.innerHTML = `
+                        <div class="job-header">
+                            <div class="job-logo">
+                                <img src="${job.company.logo}" alt="${job.company.name} logo">
+                            </div>
+                            <a target="_blank" href="detail.html?slug=${job.slug}" class="btn btn-outline">View Details</a>
+                        </div>
+                        <h3 class="job-title">${job.job.title}</h3>
+                        <p class="job-location">${job.job.location.city}</p>
+                        <p class="job-deadline">Deadline : ${job.job.deadline}</p>
+                        <p class="job-company">${job.company.name}</p>
+                    `;
+                    jobGrid.appendChild(jobCard);
+                });
+            } catch (error) {
+                console.error('Error loading popular jobs:', error);
+            }
+        }
+
+        window.addEventListener('load', loadPopularJobs);
+    </script>
+    <script src="assets/js/menu.js"></script>
+</body>
+
+</html>

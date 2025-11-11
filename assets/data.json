@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "backend-developer-intern-worlder",
+    "isPopular": true,
+    "company": {
+      "name": "Worlder TEAM Pte Ltd",
+      "logo": "https://jobs.dicoding.com/_next/image?url=https%3A%2F%2Fdicoding-web-img.sgp1.digitaloceanspaces.com%2Foriginal%2Fjobs%2Fdos-company_logo_worlder_team_pte_ltd_160125163737.png&w=1920&q=75",
+      "about": "Worlder TEAM consists of experienced technical and marketing professionals from around the globe. Our technical team obtained their Ph.D. degree from Carnegie Mellon University, Pennsylvania, USA, and specialize in artificial intelligence, computer vision, and robotics. We believe digitalization is a global phenomenon and should benefit even small business. We hope to bridge the gap for small business to digitalize and enter the global market.",
+      "website": "https://team.worldergroup.com/"
+    },
+    "job": {
+      "title": "Backend Developer Intern",
+      "level": "Junior",
+      "contractType": "Internship",
+      "position": "Junior",
+      "industry": "Software Development",
+      "location": {
+        "city": "Jakarta Pusat",
+        "address": "380 Jalan Besar #16-01 Singapore 209000"
+      },
+      "description": [
+        "Assist in the design, development, and maintenance of backend services and APIs.",
+        "Collaborate with frontend developers to integrate user-facing elements with server-side logic.",
+        "Write clean, maintainable, and efficient code.",
+        "Participate in code reviews and contribute to team knowledge sharing.",
+        "Troubleshoot, debug, and optimise existing systems.",
+        "Assist in the implementation of security and data protection measures.",
+        "Support continuous improvement by investigating alternatives and technologies and presenting them for architectural review."
+      ],
+      "requirements": [
+        "Currently pursuing a degree in Computer Science, Information Technology, or a related field, with no ongoing classes at the moment",
+        "Graduate from Bangkit Academy is preferred",
+        "Strong understanding of Golang as the server-side language,",
+        "Knowing Python and its backend framework is a plus.",
+        "Familiarity with RESTful APIs and web services.",
+        "Basic knowledge of database management systems like MySQL, PostgreSQL, or MongoDB."
+      ],
+      "deadline": "07 Maret 2025"
+    }
+  },
+  {
+    "slug": "it-program-officer-dicoding",
+    "isPopular": true,
+    "company": {
+      "name": "Dicoding Indonesia",
+      "logo": "https://jobs.dicoding.com/_next/image?url=https%3A%2F%2Fdicoding-web-img.sgp1.digitaloceanspaces.com%2Foriginal%2Fjobs%2Fdos%3Acompany_logo_dicoding_indonesia_050423140704.jpg&w=1920&q=75",
+      "about": "Visi Dicoding adalah menjadi platform edukasi teknologi terdepan yang mendorong akses literasi digital yang lebih luas untuk semua. Dicoding memiliki misi untuk mengakselerasi transisi Indonesia menuju dunia digital melalui pendidikan teknologi yang mentransformasi kehidupan.",
+      "website": "https://www.dicoding.com"
+    },
+    "job": {
+      "title": "IT Program Officer",
+      "level": "Junior",
+      "contractType": "Contract",
+      "position": "Junior",
+      "industry": "Technology",
+      "location": {
+        "city": "Kota Bandung",
+        "address": "Dicoding Space Jl. Batik Kumeli No.50, Sukaluyu, Kec. Cibeunying Kaler, Kota Bandung Jawa Barat 40123"
+      },
+      "description": [
+        "Sebagai IT Program Officer, Anda akan bekerja di bawah Program Manager dan Associate Program Manager untuk:",
+        "Mengelola administrasi berbagai program pelatihan kolaborasi mitra B2B dan B2G Dicoding secara efisien dengan menggunakan teknologi dan automasi.",
+        "Mengumpulkan, mengelola, menganalisis, melaporkan, dan mengevaluasi data/kinerja dalam program.",
+        "Mengeksekusi dan menindaklanjuti action plans dalam program.",
+        "Memastikan tercapainya standar yang ditetapkan dalam program.",
+        "Terlibat dalam koordinasi dan komunikasi antar stakeholder (users, tim, divisi, partner).",
+        "Berpartisipasi dalam mengevaluasi kinerja program serta menyelaraskan dengan kebutuhan dan ekspektasi stakeholder.",
+        "Berkontribusi dalam penyusunan strategi pengembangan program pelatihan untuk peningkatan kualitas program."
+      ],
+      "requirements": [
+        "Lulusan pendidikan formal jenjang D4/S1 (diprioritaskan Sistem Informasi, Teknik Informatika, Ilmu Komputer, atau bidang IT terkait.).",
+        "Memahami dasar-dasar bahasa pemrograman",
+        "Berpengalaman dalam menggunakan Google Apps Script dan alat automasi lainnya adalah nilai plus"
+      ],
+      "deadline": "07 Maret 2025"
+    }
+  },
+  {
+    "slug": "staff-it-support-ims",
+    "isPopular": true,
+    "company": {
+      "name": "PT. Inovasi Mitra Sejati",
+      "logo": "assets/icon/JobInsch.png",
+      "about": "PT. Inovasi Mitra Sejati is a leading IT Business Solution company in Indonesia, specializing in Banking, Multi Finance and Insurance industry",
+      "website": "https://www.ims-tec.com/"
+    },
+    "job": {
+      "title": "Staff IT Support Web Developer",
+      "level": "Junior",
+      "contractType": "Contract",
+      "position": "Junior",
+      "industry": "Software",
+      "location": {
+        "city": "Kabupaten Sleman",
+        "address": "Jalan Ringroad"
+      },
+      "description": [
+        "Mengembangkan fitur web dan mobile interface yang baru untuk pengguna",
+        "Merancang sebuah kerangka untuk membuat produk atau sistem yang sesuai dengan kebutuhan perusahaan",
+        "Berkolaborasi dengan backend developer serta marketing communication untuk mengembangkan penggunaan produk atau sistem",
+        "Meminta pendapat dan masukan serta memberikan solusi untuk pengguna",
+        "Menjamin kelayakan teknis dari desain UI/UX"
+      ],
+      "requirements": [
+        "Fresh Graduate atau Pengalaman minimal 1 tahun",
+        "Lulusan minimal SMK-S1 Rekayasa Perangkat Lunak/Informatika/Teknologi Informasi",
+        "Domisili di Yogyakarta"
+      ],
+      "deadline": "28 Maret 2025"
+    }
+  },
+  {
+    "slug": "frontend-developer-bits",
+    "isPopular": true,
+    "company": {
+      "name": "PT. BITS Miliartha (bee.id)",
+      "logo": "assets/icon/JobInsch.png",
+      "about": "PT. BITS Miliartha (bee.id) adalah perusahaan software developer akuntansi Beeaccounting, Beecloud, dan Beepos dengan ribuan customer dari seluruh indonesia. Seiring perkembangan perusahaan, kami membuka kesempatan bagi kalian yang muda, semangat, suka teknologi dan tantangan untuk bersama-sama berkontribusi membantu para pengusaha di seluruh Indonesia dalam menjalankan bisnisnya. Yuk #kerjabarengBee !!",
+      "website": "www.bee.id"
+    },
+    "job": {
+      "title": "Frontend Developer",
+      "level": "Junior",
+      "contractType": "Fulltime",
+      "position": "Junior",
+      "industry": "Software",
+      "location": {
+        "city": "Kota Surabaya",
+        "address": "Jalan Klampis Jaya no. 29J. Google Maps Surabaya : bee.id/z/petasby , Sidoarjo : bee.id/z/petasda"
+      },
+      "description": [
+        "Mengembangkan fitur web dan mobile interface yang baru untuk pengguna",
+        "Merancang sebuah kerangka untuk membuat produk atau sistem yang sesuai dengan kebutuhan perusahaan",
+        "Berkolaborasi dengan backend developer serta marketing communication untuk mengembangkan penggunaan produk atau sistem",
+        "Meminta pendapat dan masukan serta memberikan solusi untuk pengguna",
+        "Menjamin kelayakan teknis dari desain UI/UX"
+      ],
+      "requirements": [
+        "Fresh Graduate atau Pengalaman minimal 1 tahun",
+        "Lulusan minimal SMK-S1 Rekayasa Perangkat Lunak/Informatika/Teknologi Informasi",
+        "Domisili di Surabaya atau Sidoarjo"
+      ],
+      "deadline": "28 Agustus 2025"
+    }
+  },
+  {
+    "slug": "backend-developer-haitoko",
+    "isPopular": true,
+    "company": {
+      "name": "Haitoko",
+      "logo": "assets/icon/JobInsch.png",
+      "about": "Haitoko adalah perusahaan teknologi yang berfokus pada pengembangan solusi backend untuk berbagai industri.",
+      "website": "www.haitoko.com"
+    },
+    "job": {
+      "title": "Backend Developer",
+      "level": "Mid-level",
+      "contractType": "Fulltime",
+      "position": "Backend Developer",
+      "industry": "Technology",
+      "location": {
+        "city": "Kota Semarang",
+        "address": "Jalan Pemuda No. 118, Semarang"
+      },
+      "description": [
+        "Mengembangkan dan memelihara infrastruktur backend",
+        "Merancang dan mengimplementasikan API",
+        "Mengoptimalkan performa database",
+        "Berkolaborasi dengan tim frontend untuk integrasi sistem",
+        "Menerapkan praktik keamanan dalam pengembangan backend"
+      ],
+      "requirements": [
+        "Pengalaman minimal 3 tahun sebagai backend developer",
+        "Mahir dalam bahasa pemrograman seperti Python, Java, atau Node.js",
+        "Pemahaman yang kuat tentang arsitektur microservices",
+        "Pengalaman dengan database SQL dan NoSQL",
+        "Familiar dengan cloud platforms (AWS, GCP, atau Azure)"
+      ],
+      "deadline": "15 September 2025"
+    }
+  },
+  {
+    "slug": "backend-developer-jobinsch",
+    "isPopular": true,
+    "company": {
+      "name": "PT Insch Solusi Indo",
+      "logo": "assets/icon/JobInsch.png",
+      "about": "Layanan dalam pencarian pekerjaan",
+      "website": "www.jobinsch.com"
+    },
+    "job": {
+      "title": "Backend Developer",
+      "level": "Senior",
+      "contractType": "Fulltime",
+      "position": "Backend Developer",
+      "industry": "Technology",
+      "location": {
+        "city": "Kota Gorontalo",
+        "address": "Jalan Rambutan, Huangobotu, Dungingi, Kota Gorontalo"
+      },
+      "description": [
+        "Mengembangkan dan memelihara infrastruktur backend",
+        "Merancang dan mengimplementasikan API",
+        "Mengoptimalkan performa database",
+        "Berkolaborasi dengan tim frontend untuk integrasi sistem",
+        "Menerapkan praktik keamanan dalam pengembangan backend"
+      ],
+      "requirements": [
+        "Pengalaman minimal 3 tahun sebagai backend developer",
+        "Mahir dalam bahasa pemrograman seperti Python, Java, atau Node.js",
+        "Pemahaman yang kuat tentang arsitektur microservices",
+        "Pengalaman dengan database SQL dan NoSQL",
+        "Familiar dengan cloud platforms (AWS, GCP, atau Azure)"
+      ],
+      "deadline": "15 April 2025"
+    }
+  }
+]
